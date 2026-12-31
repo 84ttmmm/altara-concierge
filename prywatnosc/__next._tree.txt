@@ -1,4 +1,4 @@
-:HL["/altara-concierge/_next/static/chunks/0xd4ct3__7j0a.css","style"]
+:HL["/altara-concierge/_next/static/chunks/20nagba_rbjjr.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"prywatnosc","h":96,"c":"$Q2"}]]
-0:{"b":"M3mi7N7v6-cPXa5fTVpm4","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"mTpm1VJNrkKRkQFPEt1Vf","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
