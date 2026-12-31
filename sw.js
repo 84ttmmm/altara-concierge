@@ -15,8 +15,8 @@ const saved = (key) => caches.open(CACHE).then((c) => c.match(key));
 
 async function page(request) {
   const copy = await saved(HOME);
-  if (!copy) return fetch(request);
-  const net = fetch(request).then((r) => (r.ok ? r : copy)).catch(() => copy);
+  if (!copy) return fetch(request.url, { cache: "no-cache" });
+  const net = fetch(request.url, { cache: "no-cache" }).then((r) => (r.ok ? r : copy)).catch(() => copy);
   return Promise.race([net, new Promise((done) => setTimeout(() => done(copy), WAIT))]);
 }
 async function file(request) {
