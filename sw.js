@@ -1,5 +1,5 @@
 /* Działanie bez internetu. Pamięć zapełnia src/lib/offline.ts. */
-const CACHE = "altara-v1";
+const CACHE = "altara-v2";
 const DEV = self.location.search.includes("dev");
 /* Folder, w którym stoi strona: zwykle „/”. */
 const HOME = new URL(self.registration.scope).pathname;
